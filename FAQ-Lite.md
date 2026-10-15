@@ -18,14 +18,14 @@ MCintelligentplus（MCip）是 **AI 知識工作平台**。它把分散的文件
 - 可自行選擇模型供應商，並可選擇雲端版或私有部署。
 
 ### Q3. 可以匯入哪些資料？
-- **檔案：** PDF、Office、文字、圖片、音訊等 50 種以上格式，單檔上限 500 MB。
+- **檔案：** PDF、Office、文字、圖片、音訊等 50 種以上格式，單檔上限 50 MB。
 - **連接器：** Google Drive、OneDrive、Dropbox、Notion、Confluence、Jira、Slack、Teams、Gmail、GitHub 等。
 
 ### Q4. 支援繁體中文嗎？
 介面提供繁體中文。問答與產出的中文表現取決於所選模型；掃描檔的 OCR 品質建議以實際文件在 POC 階段驗證。
 
 ### Q5. 可以在哪些通訊工具使用？
-已提供 Microsoft Teams、Slack、Discord、Telegram、WhatsApp。**目前未內建 LINE**，可評估透過外部聊天 API 自行串接。
+已提供 Microsoft Teams、Slack、Discord、Telegram、WhatsApp。
 
 ---
 
@@ -38,7 +38,6 @@ MCintelligentplus（MCip）是 **AI 知識工作平台**。它把分散的文件
 
 ### Q7. 如何登入與控管權限？
 支援本機帳號、Google、OIDC、SAML 2.0、LDAP／LDAPS，並提供角色型權限（RBAC）。資料以**工作區**為單位隔離。
-**目前未提供** SCIM 自動帳號佈建，也**不會自動繼承**來源系統（如 SharePoint、Google Drive）的逐檔權限，建議依部門或專案切分工作區。
 
 ---
 
