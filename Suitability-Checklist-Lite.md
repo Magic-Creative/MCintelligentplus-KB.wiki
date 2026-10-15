@@ -1,6 +1,6 @@
 # MCintelligentplus 適用性評估檢核表（精簡版）
 
-> 完整版請見：[適用性評估檢核表](Suitability-Checklist-zh-Hant)　｜　更新日期：2026-10-15
+> 完整版請見：[適用性評估檢核表](Suitability-Checklist)　｜　更新日期：2026-10-15
 >
 > **用法：** 勾選符合的項目，約 10 分鐘可完成初步判斷。
 
