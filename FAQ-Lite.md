@@ -15,14 +15,14 @@ MCintelligentplus（MCip）是 **AI 知識工作平台**。它把分散的文件
 - 回答以**貴公司自己的資料**為依據，並標示出處。
 - 可連接 25 種以上資料來源，並定期同步。
 - 可產出可編輯的報告、簡報、Excel；支援多人協作與權限控管。
-- 可自行選擇模型供應商，並可選擇雲端版或私有部署。
+- 可自行選擇模型供應商，並提供雲端版或私有部署兩種方式。
 
 ### Q3. 可以匯入哪些資料？
 - **檔案：** PDF、Office、文字、圖片、音訊等 50 種以上格式，單檔上限 50 MB。
 - **連接器：** Google Drive、OneDrive、Dropbox、Notion、Confluence、Jira、Slack、Teams、Gmail、GitHub 等。
 
 ### Q4. 支援繁體中文嗎？
-介面提供繁體中文。問答與產出的中文表現取決於所選模型；掃描檔的 OCR 品質建議以實際文件在 POC 階段驗證。
+介面提供繁體中文。問答與產出的中文表現取決於所選模型；掃描檔的 OCR 品質建議以實際文件在概念驗證（POC）階段驗證。
 
 ### Q5. 可以在哪些通訊工具使用？
 已提供 Microsoft Teams、Slack、Discord、Telegram、WhatsApp。
@@ -49,10 +49,10 @@ MCintelligentplus（MCip）是 **AI 知識工作平台**。它把分散的文件
 - 此為工程估算，尚未完成該負載的實測；實際規格請於導入評估時確認。
 
 ### Q9. 可以完全離線使用嗎？
-標準部署需對外 HTTPS 連線以呼叫模型。完全離線需另備本地模型服務與 GPU 伺服器，需另行評估。
+標準部署需對外 HTTPS 連線以呼叫模型。完全離線使用需另備本地模型服務與 GPU 伺服器，並另行評估。
 
 ### Q10. 可以使用哪些模型？
-可串接 30 家以上供應商（如 OpenAI／Azure OpenAI、Anthropic、Google Gemini），也可串接自行架設的 Ollama、vLLM。客戶可依資安政策**指定模型**。
+可串接 30 家以上供應商（如 OpenAI／Azure OpenAI、Anthropic、Google Gemini），也可串接自行架設的 Ollama、vLLM。貴公司可依資安政策**指定模型**。
 
 ---
 
